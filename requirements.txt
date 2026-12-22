@@ -1,0 +1,8 @@
+aiogram
+aiohttp
+telethon
+pypdf
+python-docx
+openpyxl
+reportlab
+redis
